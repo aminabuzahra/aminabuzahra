@@ -33,7 +33,7 @@ In 2026 I finished a self-directed study of seven languages, each chosen for the
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/aminabuzahra/) · [amin.abuzahra@gmail.com](mailto:amin.abuzahra@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/aminabuzahra/) · [itch.io](https://aminabuzahra.itch.io) · [amin.abuzahra@gmail.com](mailto:amin.abuzahra@gmail.com)
 
 ---
 
