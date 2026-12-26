@@ -1,8 +1,10 @@
 # Amin Abu-Zahra
 
-I teach game development, and I build games and interactive art. I'm a Unity developer and curriculum designer with a background in computer science, software engineering and new media art, and the founder of qotpot.
+I'm a game development instructor, curriculum designer and Unity developer with a background in computer science, software engineering and new media art.
 
-I teach in Arabic and English. Most of what you'll find here is code written for my students.
+Since 2018, I've worked on interactive experiences spanning game development, virtual reality, augmented reality and interactive installations. I also design and teach courses in Arabic and English, helping students turn their ideas into playable games.
+
+I'm the founder of qotpot, a learning lab in Jerusalem. Most of what you'll find here is code written for my students.
 
 ## Course code
 
@@ -15,7 +17,7 @@ I teach in Arabic and English. Most of what you'll find here is code written for
 
 ## How I teach
 
-AI multiplies experience. Multiplied by zero, it gives a beginner fast work that looks impressive, without the compass to find what is wrong with it. So my students still spend hours programming a single movement or shaping an idea themselves. That is how the compass gets built.
+AI multiplies experience. Multiplied by zero, it gives a beginner fast work that looks impressive, without the compass to find what is wrong with it. So my students still spend hours programming a single movement or shaping an idea themselves. That is how the compass gets built: the judgment to see why a mechanic feels right or doesn't, and the personal detail that makes a game their own.
 
 ## Interactive art
 
@@ -26,7 +28,7 @@ AI multiplies experience. Multiplied by zero, it gives a beginner fast work that
 ## Tools
 
 - **Games and interaction:** Unity, C#, Unreal Engine, Kinect, VR and AR
-- **Art and sound:** Blender, Photoshop, Illustrator, After Effects, Ableton Live, Reaper
+- **Art and sound:** Blender, Photoshop, Illustrator, Aseprite, After Effects, Figma, Ableton Live, REAPER, FMOD
 - **Also:** Python, Java, Git, Docker, AWS, Arduino, Raspberry Pi
 
 In 2026 I finished a self-directed study of seven languages, each chosen for the way of thinking it represents: Haskell, Lisp, Rust, Smalltalk, Elixir, Scala and Prolog.
@@ -41,8 +43,10 @@ In 2026 I finished a self-directed study of seven languages, each chosen for the
 
 ### بالعربية
 
-أدرس تطوير الألعاب، وأبني ألعابا وأعمالا فنية تفاعلية. أنا مطور يونيتي ومصمم مناهج، بخلفية تجمع بين علم الحاسوب وهندسة البرمجيات وفنون الوسائط الجديدة، ومؤسس كوت بوت.
+أنا مدرب لتطوير الألعاب، ومصمم مناهج، ومطور ألعاب باستخدام يونيتي، بخلفية تجمع بين علم الحاسوب وهندسة البرمجيات وفنون الوسائط الجديدة.
 
-أدرس بالعربية والإنجليزية، ومعظم ما تجدونه هنا أمثلة برمجية كتبتها لطلابي: يونيتي وسي شارب وبايثون وبلندر.
+منذ عام 2018، أعمل على تطوير تجارب تفاعلية تشمل الألعاب والواقع الافتراضي والواقع المعزز والأعمال الفنية التفاعلية. كما أصمم دورات وأدرّسها باللغتين العربية والإنجليزية، وأساعد الطلاب على تحويل أفكارهم إلى ألعاب قابلة للعب.
+
+أنا مؤسس كوت بوت، وهو مختبر تعليمي في القدس. ومعظم ما تجدونه هنا أمثلة برمجية كتبتها لطلابي: يونيتي وسي شارب وبايثون وبلندر.
 
 </div>
